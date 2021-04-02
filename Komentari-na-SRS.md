@@ -1,0 +1,4 @@
+1. Naslovi poglavlja nisu numerisani u sadržaju. Stranice u čitavom dokumentu nisu numerisane, nema header, footer. Postoje velike greške u formatiranju dokumenta (indentacija, prored i slično), dokument izgleda neprofesionalno.
+2. Korisnički interfejs (poglavlje 2.1 i 3.1.1) je vrlo šturo opisan, nema nikakvih primjera izgleda (skica, mockup, screenshot), nisu navedene karakteristike korisničkog interfejsa. Ovo moram navesti kao grešku iz razloga što ste odslušali predmet IČR na kojem ste to radili.
+2. U poglavlju Ograničenja (2.4) navedena su samo ograničenja za hardver i softver.
+3. Hardverski i softverski interfejs (poglavlje 3.1) minimalni, nisu navedeni mrežni interfejsi niti korišteni formati datoteka.
