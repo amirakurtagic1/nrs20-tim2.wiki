@@ -44,7 +44,8 @@ Po dogovoru tima, odlučeno je da zadatke preuzmu:
 Ove sedmice Hamo Jazvin nije imao dodijeljenih zadataka zbog toga što njegov dio nije pokriven greškama koje su nam ukazane kroz komentare profesora za SRS.  
 
 U prilogu se nalazi link konačne verzije SRS-a:   
-[SRS](https://github.com/amirakurtagic1/nrs20-tim2/issues/9) 
-   
+[SRS - konačna verzija](https://github.com/amirakurtagic1/nrs20-tim2/issues/10)   
+ili:
+[SRS](https://github.com/amirakurtagic1/nrs20-tim2)
 
    
