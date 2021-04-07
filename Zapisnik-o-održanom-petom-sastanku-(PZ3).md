@@ -41,7 +41,10 @@ Po dogovoru tima, odlučeno je da zadatke preuzmu:
 - Naslovi poglavlja nisu numerisani u sadržaju. Stranice u čitavom dokumentu nisu numerisane, nema header, footer. Postoje velike greške u formatiranju dokumenta (indentacija, prored i slično), dokument izgleda neprofesionalno.   
 - Također, Amira Kurtagić je zadužena za ispravku KanBana, te kreiranja mailova za profesora i asistenta, kao i kreiranje accounta na cloud host-u za iste.   
   
-Ove sedmice Hamo Jazvin nije imao dodijeljenih zadataka zbog toga što njegov dio nije pokriven greškama koje su nam ukazane kroz komentare profesora za SRS.
+Ove sedmice Hamo Jazvin nije imao dodijeljenih zadataka zbog toga što njegov dio nije pokriven greškama koje su nam ukazane kroz komentare profesora za SRS.  
+
+U prilogu se nalazi link konačne verzije SRS-a:   
+[SRS](https://github.com/amirakurtagic1/nrs20-tim2/issues/9) 
    
 
    
