@@ -45,7 +45,7 @@ Ove sedmice Hamo Jazvin nije imao dodijeljenih zadataka zbog toga što njegov di
 
 U prilogu se nalazi link konačne verzije SRS-a:   
 [SRS - konačna verzija](https://github.com/amirakurtagic1/nrs20-tim2/issues/10)   
-ili:
+ili:   
 [SRS](https://github.com/amirakurtagic1/nrs20-tim2)
 
    
