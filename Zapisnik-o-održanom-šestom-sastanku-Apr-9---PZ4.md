@@ -21,7 +21,8 @@ Sastanku koji je održan 09.04.2021. godine su prisustvovali svi članovi tima.
 Prema dogovoru cijelog tima i izraženih želja za rad, zadaci su dodijeljeni prema ovom rasporedu:   
     
 **1. Belmin Began:**  
-- instalacija git servera    
+- instalacija git servera  
+- dopuniti reference u SRS dokumentu   
      
 **2. Emir Feratović:**    
 - instalacija jednog alata za timski rad    
