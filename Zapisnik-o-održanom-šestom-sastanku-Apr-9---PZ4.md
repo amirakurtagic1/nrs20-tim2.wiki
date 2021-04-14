@@ -1,5 +1,5 @@
 ## ZAPISNIK
-### o šestom održanom sastanku tima2
+### o šestom održanom sastanku tima 2
 Članovi tima 2 čine:
 
 1. Belmin Began   
