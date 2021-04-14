@@ -1,4 +1,4 @@
-## ZAPISNIK# 
+## ZAPISNIK
 ### o šestom održanom sastanku tima2
 Članovi tima 2 čine:
 
