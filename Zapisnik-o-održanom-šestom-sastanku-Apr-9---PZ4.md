@@ -26,6 +26,7 @@ Prema dogovoru cijelog tima i izraženih želja za rad, zadaci su dodijeljeni pr
      
 **2. Emir Feratović:**    
 - instalacija jednog alata za timski rad    
+(Kolega Emir se odlučio za slack, te je napravio grupu na istom gdje održavamo jedan vid komunikacije)
      
 **3. Amira Kurtagić:**    
 - instalacija Jenkinsa uz podešavanje i uvezivanje Git servera    
