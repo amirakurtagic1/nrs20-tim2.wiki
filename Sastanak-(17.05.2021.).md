@@ -34,8 +34,8 @@ se u slučaju pristupa putem http protokola automatski vrši redirekcija na http
 Podjela zadataka za razvoj aplikacije:   
 
 - Kreiranje screena za postojeće korisnike, kao i za izvještaj, te povezivanje aplikacije sa rutama na backendu (JavaFX)
+- Prepravljanje korisnika i CRUD, te kreiranje posebne rute za administatorsko kreiranje korisnika (tehničara i administratora), kao i rute za getanje svih korisnika sistema   
 - 
--   
    
    
 ### Zaključak:   
@@ -44,7 +44,8 @@ Zadaci po članovima tima su sljedeći:
 
 1.Belmin Began:   
    
-- Doraditi pipeline build na Jenkinsu koji je prethodno kreiran tako da se vrši deployment frontend i backend aplikacije u dva različita docker kontejnera.
+- Doraditi pipeline build na Jenkinsu koji je prethodno kreiran tako da se vrši deployment frontend i backend aplikacije u dva različita docker kontejnera.   
+-  Prepravljanje korisnika i CRUD-a, te kreiranje posebne rute za administatorsko kreiranje korisnika (tehničara i administratora), kao i rute za getanje svih korisnika sistema 
 
    
 2.Emir Feratović:   
