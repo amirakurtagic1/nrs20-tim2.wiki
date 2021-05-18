@@ -75,4 +75,5 @@ isključivo kroz nginx.
 Za izradu zadataka koji su vezani za projektni zadatak 8 je rok 23.05.2021. godine u 23:59. Za ostale navedene zadatke je postavljan rok od 7 dana, preciznije: 24.05.2021.godine.   
    
 _Napomena:_   
-Hamo Jazvin se više ne odaziva sastancima, kao ni projektnim zadacima.
+Hamo Jazvin se više ne odaziva sastancima, kao ni projektnim zadacima.   
+Zbog poteškoća sa serverom i padom istog na određeni period, tim nije mogao završiti projektni zadatak 7 u roku.
